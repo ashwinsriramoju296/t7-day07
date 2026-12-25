@@ -1,0 +1,12 @@
+date,supplier,line_item,amount,currency
+2026-11-15,Marine Parts Co,Engine oil filter,90.00,EUR
+2026-11-15,Marine Parts Co,Spark plug set,120.00,EUR
+2026-11-15,Marine Parts Co,Fuel pump gasket,34.00,EUR
+2026-11-22,Azur Fuel Services,"Marine diesel, 200L",320.00,EUR
+2026-11-22,Azur Fuel Services,Delivery surcharge,25.00,EUR
+2026-12-03,Riviera Provisions,Fresh produce box,180.00,EUR
+2026-12-03,Riviera Provisions,Mineral water (24x),36.00,EUR
+2026-12-03,Riviera Provisions,Cleaning supplies,45.50,EUR
+2026-12-10,Monaco Yacht Cleaning,Exterior wash,250.00,EUR
+2026-12-10,Monaco Yacht Cleaning,Interior deep clean,180.00,EUR
+2026-12-10,Monaco Yacht Cleaning,Teak deck treatment,95.00,EUR
